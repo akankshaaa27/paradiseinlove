@@ -1,0 +1,43 @@
+i want create the 4 tables which is conected to each others wit id keys 
+
+1 Products
+  -id
+ -name
+
+2 Categorys 
+ -id
+-brand 
+ -price 
+ -MRP
+ -offers
+ -replacement
+ -paymethod
+ -photos
+
+3 details
+ -id
+ -brand
+ - model_no
+ -relase_Date
+ -processor
+ -storage
+ -connectivity
+ -display
+ -camera
+ audio
+ -os
+ -dimansion
+ -weight
+ -colour
+ -build
+ -avaibility
+
+4 raetings
+ -id
+ -username
+ -feedback
+ -stars
+ -photos
+
+u can add any thing  but i wnat this 4 table conect with each other like 
+product is main  they can give refrence  by id to category then category give refrence id to details also the ratings 

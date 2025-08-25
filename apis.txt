@@ -1,0 +1,21 @@
+Here’s how your API endpoint URLs will look based on your local Node.js + Express setup (running on http://localhost:5000):
+
+✅ PRODUCT APIs
+Method	Endpoint	Description
+POST	/products	Create a product
+GET	/products	Get all products
+
+✅ CATEGORY APIs
+Method	Endpoint	Description
+POST	/categories	Create a category (linked to product)
+GET	/categories	Get all categories (with product info)
+
+✅ DETAILS APIs
+Method	Endpoint	Description
+POST	/details	Create product details (linked to category)
+GET	/details	Get all details (with category info)
+
+✅ RATINGS APIs
+Method	Endpoint	Description
+POST	/ratings	Submit a rating (linked to category)
+GET	/ratings	Get all ratings (with category info)
